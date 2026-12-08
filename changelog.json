@@ -1,6 +1,193 @@
 {
   "releases": [
     {
+      "version": "1.00.26",
+      "date": "2026-12-07",
+      "items": [
+        {
+          "type": "new",
+          "title": "Databases",
+          "body": "Build your own databases: table, board, list, calendar, timeline, chart, gallery, feed and form views, with relations, rollups, formulas, sub-items, page templates, automations and reminders on dates. Put one inside a page or keep it on its own. They sync with the phone app."
+        },
+        {
+          "type": "new",
+          "title": "Smart views",
+          "body": "Save a search across every page, by tag and date, and open it like a list."
+        },
+        {
+          "type": "new",
+          "title": "Covers, icons and columns",
+          "body": "Give a page a cover (a colour or your own photo) and an icon, and set text side by side in columns."
+        },
+        {
+          "type": "new",
+          "title": "Trash",
+          "body": "Deleted pages go to Trash, at the bottom of the sidebar. Bring one back, or delete it for good."
+        },
+        {
+          "type": "new",
+          "title": "Connect your AI",
+          "body": "Settings → AI apps can let an AI app on this computer, such as Claude, find, read and write your pages. It is off until you turn it on."
+        },
+        {
+          "type": "new",
+          "title": "Ask Claude",
+          "body": "Ask Claude about your notes inside NorthClover, using your own Claude key (Settings → AI apps)."
+        },
+        {
+          "type": "improved",
+          "title": "Pages save as you write",
+          "body": "Page view saves on its own, and a blank page you leave is not kept."
+        },
+        {
+          "type": "fixed",
+          "title": "To-dos",
+          "body": "Ticking a to-do no longer moves your cursor, and clicking a to-do's words no longer ticks it."
+        }
+      ]
+    },
+    {
+      "version": "1.00.25",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "type": "improved",
+          "title": "Moved your key by mistake?",
+          "body": "After you move your key, Settings → New computer shows the date and time it left this computer, with a Use my key here again button to bring it back."
+        }
+      ]
+    },
+    {
+      "version": "1.00.24",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "type": "new",
+          "title": "Moving to a new computer",
+          "body": "Settings has a new page, New computer, that walks you through it: pack your notes into one file, have your recovery code ready, and move your key. On the new computer, open the file, type the code and your key."
+        },
+        {
+          "type": "new",
+          "title": "Move your key yourself",
+          "body": "A key works on one computer at a time. Move my key frees it on your old computer so your new one can use it, with no need to email us. If a key is still in use somewhere else, NorthClover now says how to free it."
+        }
+      ]
+    },
+    {
+      "version": "1.00.23",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "type": "improved",
+          "title": "Your notes stay open when a plan ends",
+          "body": "If your free trial or plan ends, NorthClover no longer locks you out. Everything you wrote stays open to read, search and export, and you can still delete things. Adding or changing things waits until you activate again."
+        },
+        {
+          "type": "improved",
+          "title": "It tells you why",
+          "body": "The bar at the bottom and the activation screen now say what happened: the trial ended, a yearly plan ended (and when), a refund, or a licence check that couldn't reach the internet, with a Check again button for that one."
+        },
+        {
+          "type": "fixed",
+          "title": "No more slowdowns while offline",
+          "body": "After a long time offline, NorthClover could pause on every click while it tried to reach the licence server. It now waits ten minutes between tries."
+        }
+      ]
+    },
+    {
+      "version": "1.00.22",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "type": "fixed",
+          "title": "Clearer licence key messages",
+          "body": "If a licence key isn't accepted, the activation screen now says why (a mistyped key, no internet, a key for another product) and what to do next, with a support address and a short code to mention."
+        }
+      ]
+    },
+    {
+      "version": "1.00.21",
+      "date": "2026-10-23",
+      "items": [
+        {
+          "type": "new",
+          "title": "Vision Boards are now Boards",
+          "body": "A cleaner, edge-to-edge canvas with a toolbar at the bottom that stays put. Add text, notes, shapes, photos and colour swatches, and give each board its own surface and dotted background."
+        },
+        {
+          "type": "new",
+          "title": "Board templates",
+          "body": "Start from one of 11 ready-made layouts — a moodboard, a project plan, a weekly reset, a study map and more — then make every piece yours."
+        },
+        {
+          "type": "new",
+          "title": "Colour swatches",
+          "body": "Add a colour to any board with its name and hex code, from the presets or your own colour, and style its caption."
+        },
+        {
+          "type": "new",
+          "title": "Select, group and duplicate",
+          "body": "Drag a box or shift-click to select several objects, then group them so they move together, or duplicate them in one go."
+        },
+        {
+          "type": "new",
+          "title": "Attach a board to a note",
+          "body": "Type / in a note or a day's entry and choose Attach board. The board opens with one click, and it works with boards made on your phone too."
+        },
+        {
+          "type": "improved",
+          "title": "Text that fits",
+          "body": "Plain text on a board sizes itself to your words, and the board editor's settings now update as you type."
+        },
+        {
+          "type": "improved",
+          "title": "Lighter board photos",
+          "body": "Photos added to a board on your phone arrive at a sensible size and the right way up, so boards stay quick on both devices."
+        },
+        {
+          "type": "new",
+          "title": "Month remarks",
+          "body": "When a month with a 6-Month goal ends, NorthClover asks once how it went. Add a remark, and it stays on that month's card — tap See remark to read it again."
+        },
+        {
+          "type": "fixed",
+          "title": "Syncing two computers through your phone",
+          "body": "Pictures, voice notes and files in notes, and links between notes, now come through correctly when you sync one computer with your phone and then another."
+        }
+      ]
+    },
+    {
+      "version": "1.00.20",
+      "date": "2026-10-05",
+      "items": [
+        {
+          "type": "new",
+          "title": "Reminders, redesigned",
+          "body": "Add and edit reminders in a clear pop-up with a live preview, filter them by Today, Repeating and One-time, and tick off what's due today with Mark done."
+        },
+        {
+          "type": "new",
+          "title": "Date and time pickers",
+          "body": "Picking a date, time or month now uses NorthClover's own calendar and clock, with quick picks like Tomorrow or Evening."
+        },
+        {
+          "type": "improved",
+          "title": "6-Month Goals at a glance",
+          "body": "See how many months have a goal, this month's goal and the six months in one card, and edit any month by clicking it."
+        },
+        {
+          "type": "improved",
+          "title": "Easier phone pairing",
+          "body": "The Sync screen now walks you through linking your phone in three steps, with a code you can copy and a clearer list of linked phones."
+        },
+        {
+          "type": "improved",
+          "title": "Timeline and Rewards polish",
+          "body": "The Timeline's arrows say where they go and it reads better over Scenery; challenges without a picture get a colourful cover, and every screen has a roomier header."
+        }
+      ]
+    },
+    {
       "version": "1.00.19",
       "date": "2026-10-05",
       "items": [
@@ -44,6 +231,230 @@
           "type": "improved",
           "title": "Page View reads like a real document",
           "body": "Notes sit in a centred column at a comfortable reading width, with more space between paragraphs and softer text that's easier on the eyes."
+        }
+      ]
+    },
+    {
+      "version": "1.00.17",
+      "date": "2026-09-19",
+      "items": [
+        {
+          "type": "fixed",
+          "title": "Dodo license activation for India plans",
+          "body": "Annual and lifetime India license keys now activate correctly. The app also remembers an activation while finishing setup, so retrying does not use another device slot."
+        },
+        {
+          "type": "fixed",
+          "title": "Activated status updates immediately",
+          "body": "After a successful activation, NorthClover refreshes the license status so your paid plan appears without restarting."
+        }
+      ]
+    },
+    {
+      "version": "1.00.16",
+      "date": "2026-09-15",
+      "items": [
+        {
+          "type": "new",
+          "title": "Import a whole ChatGPT or Claude chat from its share link",
+          "body": "In the chat, click Share and copy the link, then paste it in Settings → Import → AI chats. Every message comes in, however long the chat, as one page laid out like the conversation. You see it before anything is added."
+        },
+        {
+          "type": "improved",
+          "title": "ChatGPT, Claude and Gemini in Import",
+          "body": "Import now has its own AI chats section with each app. For Gemini, or to keep pictures, save the chat page with Ctrl+S and choose that file."
+        }
+      ]
+    },
+    {
+      "version": "1.00.15",
+      "date": "2026-09-15",
+      "items": [
+        {
+          "type": "new",
+          "title": "Import a saved AI chat",
+          "body": "Saved a ChatGPT, Claude or Gemini chat with Ctrl+S? Choose that file in Settings → Import and it becomes one page laid out like the conversation, with its pictures, tables and code."
+        },
+        {
+          "type": "new",
+          "title": "Import from other apps in one click",
+          "body": "A small chip in the corner shows the apps you can bring notes from. Click it to go straight to Import, or close it if you don't need it."
+        },
+        {
+          "type": "improved",
+          "title": "Space to write where it matters",
+          "body": "Yearly Goal and Manifestation open at full height. Today and the Notes composer grow when you click in to write and shrink back when you're done."
+        },
+        {
+          "type": "fixed",
+          "title": "Callouts readable in dark themes",
+          "body": "Callout boxes in notes now follow your theme instead of showing light colours on a dark page."
+        }
+      ]
+    },
+    {
+      "version": "1.00.14",
+      "date": "2026-09-15",
+      "items": [
+        {
+          "type": "improved",
+          "title": "Better protected against tampering",
+          "body": "NorthClover's own pages and scripts are now sealed inside the app instead of sitting as editable files, and it checks them every time it starts. If they were ever changed, it asks you to reinstall. Your journal is never touched."
+        },
+        {
+          "type": "improved",
+          "title": "Nothing slipped in can send your notes anywhere",
+          "body": "The app window now only runs NorthClover's own code and only talks to NorthClover itself, so code injected from outside couldn't send your writing over the internet."
+        }
+      ]
+    },
+    {
+      "version": "1.00.13",
+      "date": "2026-09-15",
+      "items": [
+        {
+          "type": "improved",
+          "title": "Room to write as soon as you start",
+          "body": "Today, the Notes composer, Manifestation and Yearly Goal start compact and smoothly open up to full height when you click in to write."
+        },
+        {
+          "type": "fixed",
+          "title": "Opening a note from a reminder",
+          "body": "“Open this note” on a reminder now goes straight to that note in Page View, without making an empty page first."
+        },
+        {
+          "type": "improved",
+          "title": "A sharper introduction",
+          "body": "The pictures in the introduction stay crisp at every window size instead of looking slightly blurry."
+        }
+      ]
+    },
+    {
+      "version": "1.00.12",
+      "date": "2026-09-14",
+      "items": [
+        {
+          "type": "improved",
+          "title": "Much faster everywhere",
+          "body": "Saving, opening pages and loading lists no longer pause for a couple of seconds each time. Saves now take a blink instead of up to four seconds."
+        },
+        {
+          "type": "new",
+          "title": "Journal entries sync with your phone",
+          "body": "Daily journal entries and your energy rating now sync both ways with the NorthClover phone app. Update the phone app too."
+        },
+        {
+          "type": "new",
+          "title": "Import from Obsidian, Evernote, Bear, Logseq, Joplin, Google Docs and Word",
+          "body": "Settings → Import now brings notes over from more apps, plus HTML, CSV and text files. For a big export, tick just the parts you want before anything is added."
+        },
+        {
+          "type": "new",
+          "title": "Keyboard shortcuts and a command palette",
+          "body": "Press Ctrl+P to jump to any page or action, and Ctrl+N for a new page. Settings → Shortcuts lists them all, and you can change any shortcut to keys you prefer."
+        },
+        {
+          "type": "improved",
+          "title": "A clearer knowledge graph",
+          "body": "The Tags view groups notes around each tag, so you can see what belongs together. Click a tag to focus on it."
+        },
+        {
+          "type": "fixed",
+          "title": "Nothing is lost when a save fails",
+          "body": "If NorthClover can't save, it now tells you and keeps your writing on screen, instead of saying \"Saved\". Switching days in your journal waits for the save, so an entry can't end up under the wrong date."
+        },
+        {
+          "type": "improved",
+          "title": "Safer restores",
+          "body": "Restoring a backup checks it first and changes nothing if it's damaged. What you had before is saved as a backup, and if anything goes wrong midway, everything is put back as it was."
+        }
+      ]
+    },
+    {
+      "version": "1.00.11",
+      "date": "2026-09-14",
+      "items": [
+        {
+          "type": "new",
+          "title": "Pages inside pages",
+          "body": "Put pages inside other pages, like Notion. Type /page to add one right where you're writing, or use + in the page list. Double-click a page link to rename it, and the side panel lists every page inside the one you're on."
+        },
+        {
+          "type": "new",
+          "title": "Import from Notion",
+          "body": "Bring your Notion pages over in Settings → Import. Pages keep the pages inside them, links, tables and images, and you see what's coming before anything is added. Everything is read on your computer."
+        },
+        {
+          "type": "fixed",
+          "title": "Syncing no longer strips formatting from notes",
+          "body": "Syncing with the phone could remove bullet lists, headings, tables and note links from desktop notes, even ones never opened on the phone. Update the phone app too so both sides keep everything."
+        },
+        {
+          "type": "fixed",
+          "title": "Bullet lists and note links stay put when you open a note",
+          "body": "Opening a note could move its bullet lists into the read-only checklist box and turn note links into dead links. Both now open as they were saved, and clicking a note link in Page View opens that page."
+        },
+        {
+          "type": "improved",
+          "title": "A calmer editor",
+          "body": "The formatting toolbar stays dimmed until you reach for it, and the side panel no longer casts a shadow over the page."
+        }
+      ]
+    },
+    {
+      "version": "1.00.10",
+      "date": "2026-09-13",
+      "items": [
+        {
+          "type": "fixed",
+          "title": "License keys activate again",
+          "body": "Entering a valid license key could wrongly say \"This license is inactive.\" The key is now checked properly, and if the license server can't be reached you'll be told to try again instead."
+        },
+        {
+          "type": "fixed",
+          "title": "Your trial status is shown correctly",
+          "body": "During the free trial, Settings showed \"Activated\" and hid the license key field. It now shows how many trial days are left, and you can activate at any time."
+        },
+        {
+          "type": "improved",
+          "title": "Settings keeps the same size",
+          "body": "The Settings window no longer grows or shrinks as you switch tabs or when there's a long list of what's new. Longer sections scroll instead."
+        }
+      ]
+    },
+    {
+      "version": "1.00.9",
+      "date": "2026-09-13",
+      "items": [
+        {
+          "type": "new",
+          "title": "Groups on the knowledge graph",
+          "body": "Notes that are linked to each other now form a group with its own colour. Each group is named after its most connected note, and you can rename or recolour it."
+        },
+        {
+          "type": "new",
+          "title": "Group by links or by tags",
+          "body": "Switch the map between linked groups and tag colours. Showing one tag keeps each of its projects as a separate island."
+        },
+        {
+          "type": "new",
+          "title": "Search the map",
+          "body": "Find a note on the graph by name. Matches stay bright, everything else fades, and Enter zooms straight to them."
+        },
+        {
+          "type": "improved",
+          "title": "A calmer, clearer graph",
+          "body": "Notes that aren't linked to anything are hidden until you want them, labels no longer overlap, and you can zoom, pan and fit the map to the screen."
+        },
+        {
+          "type": "fixed",
+          "title": "No more flicker when hovering the graph",
+          "body": "Highlighting a note now fades smoothly, and the map settles and stays still instead of constantly shifting."
+        },
+        {
+          "type": "fixed",
+          "title": "Note previews show symbols correctly",
+          "body": "Notes containing characters like < and > showed them as codes such as &lt; in previews, reminders and the graph."
         }
       ]
     },
